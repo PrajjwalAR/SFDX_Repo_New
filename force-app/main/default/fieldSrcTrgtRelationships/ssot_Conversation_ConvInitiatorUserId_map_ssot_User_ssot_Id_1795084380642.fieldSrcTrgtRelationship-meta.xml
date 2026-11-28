@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FieldSrcTrgtRelationship xmlns="http://soap.sforce.com/2006/04/metadata">
+    <definitionCreationType>Standard</definitionCreationType>
+    <lookupFieldName>ssot__Conversation__dlm.rel_1795084380642_end__c</lookupFieldName>
+    <masterLabel>ssot_Conversation_ConvInitiatorUserId_map_ssot_User_ssot_Id_1795084380642</masterLabel>
+    <relationshipCardinality>ManyToOne</relationshipCardinality>
+    <sourceFieldName>ssot__Conversation__dlm.ConvInitiatorUserId__c</sourceFieldName>
+    <targetFieldName>ssot__User__dlm.ssot__Id__c</targetFieldName>
+</FieldSrcTrgtRelationship>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StreamingAppDataConnector xmlns="http://soap.sforce.com/2006/04/metadata">
+    <appIdentifier>a2a09af6-6a31-400f-afad-1ea89998d0f4</appIdentifier>
+    <dataConnectorType>StreamingApp</dataConnectorType>
+    <masterLabel>AgenticConnector</masterLabel>
+    <streamingAppDataConnectorType>ServerApp</streamingAppDataConnectorType>
+</StreamingAppDataConnector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FieldSrcTrgtRelationship xmlns="http://soap.sforce.com/2006/04/metadata">
+    <definitionCreationType>Standard</definitionCreationType>
+    <lookupFieldName>AiParticipantInsight_std__dlm.rel_1795084370483_end__c</lookupFieldName>
+    <masterLabel>AiParticipantInsight_std_IndividualId_map_ssot_Individual_ssot_Id_1795084370483</masterLabel>
+    <relationshipCardinality>ManyToOne</relationshipCardinality>
+    <sourceFieldName>AiParticipantInsight_std__dlm.IndividualId__c</sourceFieldName>
+    <targetFieldName>ssot__Individual__dlm.ssot__Id__c</targetFieldName>
+</FieldSrcTrgtRelationship>

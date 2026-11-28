@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataSourceObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <dataSource>AgenticConnector_AiAgentSession_3B48E6E9</dataSource>
+    <externalRecordIdentifier>AgenticConnector_AiAgentSession_3B48E6E9</externalRecordIdentifier>
+    <masterLabel>AgenticConnector_AiAgentSession_3B48E6E9</masterLabel>
+</DataSourceObject>

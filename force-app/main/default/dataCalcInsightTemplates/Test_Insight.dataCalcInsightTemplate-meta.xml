@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataCalcInsightTemplate xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <builderExpression xsi:nil="true"/>
+    <creationType>Custom</creationType>
+    <dataspaceName>default</dataspaceName>
+    <dataspacePrefix xsi:nil="true"/>
+    <definitionType>CALCULATED_METRIC</definitionType>
+    <description xsi:nil="true"/>
+    <developerName>Test_Insight</developerName>
+    <expression>SELECT
+    {Source:Individual__dlm}.{Source_Field:ssot__Id__c} AS {CI_Target_Field:IndividualId__c},
+    AVG({Source:Individual__dlm}.{Source_Field:Purchase_Amount__c}) AS {CI_Target_Field:AvgPurchaseAmount__c},
+    COUNT({Source:Individual__dlm}.{Source_Field:ssot__Id__c}) AS {CI_Target_Field:PurchaseCount__c}
+FROM
+    {Source:ssot__Individual__dlm} AS {Source:Individual__dlm}
+GROUP BY
+    {Source:Individual__dlm}.{Source_Field:ssot__Id__c}</expression>
+    <masterLabel>Test_Insight</masterLabel>
+</DataCalcInsightTemplate>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSetGroup xmlns="http://soap.sforce.com/2006/04/metadata">
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>HealthCloudPermissionSet</label>
+    <permissionSets>force__BehavioralHealthApp</permissionSets>
+    <permissionSets>force__HCAdvancedTherapyOrchestration</permissionSets>
+    <permissionSets>force__HCAnalyticsAdmin</permissionSets>
+    <permissionSets>force__HCAnalyticsUser</permissionSets>
+    <permissionSets>force__HCCrisisSupportCenter</permissionSets>
+    <permissionSets>force__HSSMPermSet</permissionSets>
+    <permissionSets>force__HcHomeHealthCaregiverPsl</permissionSets>
+    <permissionSets>force__HcHomeHealthClinicianPsl</permissionSets>
+    <permissionSets>force__HcHomeHealthPatientPsl</permissionSets>
+    <permissionSets>force__HcHomeHealthQuotePsl</permissionSets>
+    <permissionSets>force__HealthCloudAppointmentManagement</permissionSets>
+    <permissionSets>force__HealthCloudAppointmentSelfService</permissionSets>
+    <permissionSets>force__HealthCloudFoundation</permissionSets>
+    <permissionSets>force__HealthCloudMemberServices</permissionSets>
+    <permissionSets>force__HealthCloudPRM</permissionSets>
+    <permissionSets>force__HealthCloudProviderNetworkManagement</permissionSets>
+    <permissionSets>force__HealthCloudProviderSearch</permissionSets>
+    <permissionSets>force__HealthCloudProviderSearchDpe</permissionSets>
+    <permissionSets>force__HealthCloudSocialDeterminants</permissionSets>
+    <permissionSets>force__HealthCloudStarter</permissionSets>
+    <permissionSets>force__HealthCloudUtilizationManagement</permissionSets>
+    <permissionSets>force__HealthCloudVideoCalls</permissionSets>
+    <permissionSets>force__HealthCloudVideoCallsExperienceCloud</permissionSets>
+    <permissionSets>force__HlsClinicalDecisionSupport</permissionSets>
+    <permissionSets>force__HomeHealthQuoteFieldAccess</permissionSets>
+    <permissionSets>force__HrServiceWorkspaceHrPsnl</permissionSets>
+    <permissionSets>force__HyperionCASCPermSet</permissionSets>
+    <status>Updated</status>
+</PermissionSetGroup>
