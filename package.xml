@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+<?xml version="1.0" encoding="UTF-8"?><Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
         <members>Referral_Management_306002f7_a36c_11f1_b01f_8934a1bc3e85</members>
         <name>ActionPlanTemplate</name>
@@ -6700,6 +6699,8 @@
         <name>ApexClass</name>
     </types>
     <types>
+        <members>FSL__ChatterAction</members>
+        <members>FSL__ChatterActionCommunities</members>
         <members>SiteHeader</members>
         <members>SitePoweredBy</members>
         <members>et4ae5__ConfigIncludes</members>
@@ -6782,10 +6783,6 @@
         <name>CustomLabel</name>
     </types>
     <types>
-        <members>CustomLabels</members>
-        <name>CustomLabels</name>
-    </types>
-    <types>
         <members>RollbackCheck__c</members>
         <name>CustomObject</name>
     </types>
@@ -6841,5 +6838,5 @@
         <members>Case</members>
         <name>Workflow</name>
     </types>
-    <version>67.0</version>
+    <version>68.0</version>
 </Package>
