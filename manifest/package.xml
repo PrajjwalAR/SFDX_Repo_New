@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+<?xml version="1.0" encoding="UTF-8"?><Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <version>67.0</version>
     <types>
         <members>Referral_Management_306002f7_a36c_11f1_b01f_8934a1bc3e85</members>
         <name>ActionPlanTemplate</name>
@@ -7,6 +7,9 @@
     <types>
         <members>A</members>
         <members>A00</members>
+        <members>A000</members>
+        <members>A0000</members>
+        <members>A00000</members>
         <members>A0BasicClass</members>
         <members>A30</members>
         <members>A32</members>
@@ -8937,16 +8940,7 @@
         <name>CustomLabel</name>
     </types>
     <types>
-        <members>CustomLabels</members>
-        <name>CustomLabels</name>
-    </types>
-    <types>
         <members>Audience</members>
         <name>DataCategoryGroup</name>
     </types>
-    <types>
-        <members>Account</members>
-        <name>Workflow</name>
-    </types>
-    <version>68.0</version>
 </Package>
