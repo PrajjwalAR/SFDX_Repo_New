@@ -3,7 +3,7 @@
     <apiVersion>48.0</apiVersion>
     <packageVersions>
         <majorNumber>264</majorNumber>
-        <minorNumber>13</minorNumber>
+        <minorNumber>14</minorNumber>
         <namespace>omnistudio</namespace>
     </packageVersions>
     <status>Active</status>
