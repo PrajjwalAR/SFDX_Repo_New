@@ -6,8 +6,16 @@
         <name>ApexClass</name>
     </types>
     <types>
+        <members>Account.PK3680_New__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
         <members>PK3680_Repro</members>
         <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>Account.PK3680_RT</members>
+        <name>RecordType</name>
     </types>
     <version>68.0</version>
 </Package>
