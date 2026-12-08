@@ -1,6 +1,6 @@
 public class A{
 
-  Account a1 = new Account();
+  Account a2 = new Account();
 Account a11 = new Account();
 Contact c = new Contact();
  Contact c111 = new Contact();
