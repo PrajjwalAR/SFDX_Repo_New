@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+<?xml version="1.0" encoding="UTF-8"?><Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
         <members>Referral_Management_306002f7_a36c_11f1_b01f_8934a1bc3e85</members>
         <name>ActionPlanTemplate</name>
@@ -6751,13 +6750,22 @@
         <name>CnfgMgmtRelationTypeDef</name>
     </types>
     <types>
+        <members>PK2967_Redemption_Request__c.Approver_Note__c</members>
+        <members>PK2967_Redemption_Request__c.Status__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
         <members>AC1</members>
         <members>AC2</members>
         <name>CustomLabel</name>
     </types>
     <types>
-        <members>CustomLabels</members>
-        <name>CustomLabels</name>
+        <members>PK2967_Redemption_Request__c</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>PK2967_Redemption_Request__c-de</members>
+        <name>CustomObjectTranslation</name>
     </types>
     <types>
         <members>Audience</members>
@@ -6795,6 +6803,10 @@
     <types>
         <members>AR39966_UseAnyApiAuth</members>
         <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>PK2967_Redemption_Request__c.Manager_Access__c</members>
+        <name>SharingReason</name>
     </types>
     <types>
         <members>TestTelemetryActionDefinition</members>
