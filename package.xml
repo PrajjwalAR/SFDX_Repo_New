@@ -31,6 +31,9 @@
         <members>CommunitiesSelfRegConfirmControllerTest</members>
         <members>CommunitiesSelfRegController</members>
         <members>CommunitiesSelfRegControllerTest</members>
+        <members>FSL__AppointmentBookingCommunityController</members>
+        <members>FSL__ChatterActionCommunitiesController</members>
+        <members>FSL__ut_AppointmentBookingCommunityController</members>
         <members>FlowFindCollection</members>
         <members>FlowFindCollectionTest</members>
         <members>FlowFindCollection_WithoutSharing</members>
@@ -71,6 +74,8 @@
         <members>RevInsightsRemoter</members>
         <members>SDO_Community_ArticleDataCategory</members>
         <members>SDO_Community_ArticlePagedResult</members>
+        <members>SDO_Community_IdeaController</members>
+        <members>SDO_Community_IdeaController_Test</members>
         <members>SDO_Community_LandingController</members>
         <members>SDO_Community_SelfRegController</members>
         <members>SDO_Community_knowledgeSearch_CT</members>
