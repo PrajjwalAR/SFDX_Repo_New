@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UIObjectRelationConfig xmlns="http://soap.sforce.com/2006/04/metadata">
+    <UIObjectRelationFieldConfigs>
+        <displayLabel>Phone:</displayLabel>
+        <queryText>{&quot;fieldNode&quot;:{&quot;fieldEnumOrId&quot;:&quot;Phone&quot;},&quot;startNode&quot;:{&quot;initialObject&quot;:&quot;RelatedObject&quot;},&quot;traversalNodes&quot;:[]}</queryText>
+        <rowOrder>1</rowOrder>
+    </UIObjectRelationFieldConfigs>
+    <contextObject>Contact</contextObject>
+    <directRelationshipField>AccountId</directRelationshipField>
+    <isActive>true</isActive>
+    <masterLabel>TestConfig</masterLabel>
+    <relatedObject>Account</relatedObject>
+    <relationshipType>Direct</relationshipType>
+</UIObjectRelationConfig>

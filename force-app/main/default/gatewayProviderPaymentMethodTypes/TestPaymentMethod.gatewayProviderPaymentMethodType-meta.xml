@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GatewayProviderPaymentMethodType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <gtwyProviderPaymentMethodType>CREDIT_CARD</gtwyProviderPaymentMethodType>
+    <masterLabel>Test Payment Method</masterLabel>
+    <paymentMethodType>CardPaymentMethod</paymentMethodType>
+</GatewayProviderPaymentMethodType>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StageDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <masterLabel>Opportunity Stage</masterLabel>
+    <referenceObject>Opportunity</referenceObject>
+    <referenceObjectField>StageName</referenceObjectField>
+    <referenceObjectRecordType>Opportunity.SimpleOpportunity</referenceObjectRecordType>
+    <stageTransition>
+        <customPermission>FSL__Enable_Check_Rules</customPermission>
+        <fromStageValue>Qualification</fromStageValue>
+        <toStageValue>Discovery</toStageValue>
+    </stageTransition>
+    <stageTransition>
+        <customPermission>FSL__Enable_Check_Rules</customPermission>
+        <fromStageValue>Discovery</fromStageValue>
+        <toStageValue>Proposal/Quote</toStageValue>
+    </stageTransition>
+    <stageValue>
+        <stepGroup>
+            <name>Qualification</name>
+            <step>
+                <apiName>Review</apiName>
+                <assignedToUser>autorabit.demo@autorabit.com2026_06_29_14-52-29.demo.authref</assignedToUser>
+                <isAdhoc>false</isAdhoc>
+                <isVisibleByExternalUsers>false</isVisibleByExternalUsers>
+                <name>Review</name>
+                <stepType>ManualTask</stepType>
+            </step>
+        </stepGroup>
+        <value>Qualification</value>
+    </stageValue>
+    <stageValue>
+        <value>Discovery</value>
+    </stageValue>
+    <stageValue>
+        <value>Proposal/Quote</value>
+    </stageValue>
+</StageDefinition>

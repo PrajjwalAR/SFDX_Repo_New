@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FieldMappingConfig xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldMappingConfigItems>
+        <destinationFieldId>LastGatewayErrorMessage</destinationFieldId>
+        <destinationObjectId>GiftTransaction</destinationObjectId>
+        <isActive>false</isActive>
+        <isOverriddenByNull>false</isOverriddenByNull>
+        <sequence>1</sequence>
+        <sourceFieldId>Test__c</sourceFieldId>
+    </fieldMappingConfigItems>
+    <masterLabel>FieldMappingConfig</masterLabel>
+    <processType>GiftEntry</processType>
+    <sourceObjectId>GiftEntry</sourceObjectId>
+</FieldMappingConfig>
